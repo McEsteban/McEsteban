@@ -1,12 +1,12 @@
-<h1 align="center">Hola, soy Esteban Mayorga Castro 👋</h1>
+<h1 align="center">Hi, I'm Esteban Mayorga Castro 👋</h1>
 <p align="center">
-  Desarrollador full-stack en formación · Costa Rica 🇨🇷<br>
-  Me gusta construir software que resuelve problemas reales de operación: trazabilidad, calidad, mantenimiento y datos.
+  Information Systems Engineering graduate · Full-stack developer · El Salvador 🇸🇻<br>
+  I like building software that solves real operational problems: traceability, quality, maintenance and data.
 </p>
 
 ---
 
-### 🛠️ Tecnologías
+### 🛠️ Tech stack
 
 <p>
   <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=white" alt="Python">
@@ -27,20 +27,20 @@
 
 ---
 
-### 🚀 Proyectos destacados
+### 🚀 Featured projects
 
-| Proyecto | Qué hace | Tecnologías |
+| Project | What it does | Tech |
 |---|---|---|
-| 🥛 **[Trazabilidad Láctea](https://github.com/McEsteban/trazabilidad-lactea)** | Sistema para plantas de lácteos: recepción de materia prima, laboratorio, producción e inventario por lote, con **firma por PIN** de quien registra, reportes PDF y conexión a Power BI. Probado con una jornada simulada y 136 ataques de inyección SQL. | React · Vite · Tailwind · FastAPI · PostgreSQL |
-| 📸 **[FotoLab](https://github.com/McEsteban/fotolab-analizador-fotografico)** · [demo](https://mcesteban.github.io/fotolab-analizador-fotografico/) | Analiza la calidad técnica de una foto (nitidez, exposición, contraste, paleta) y revela sus metadatos ocultos, como la **ubicación GPS**; permite descargarla limpia. La demo corre el motor de Python **dentro del navegador**. | React · Vite · Tailwind · FastAPI · NumPy · Pyodide |
-| 🅿️ **[CrPark](https://github.com/McEsteban/crpark-estacionamiento-municipal)** | App Android para pagar el estacionamiento municipal en Costa Rica: vehículos, sesiones con cuenta regresiva en vivo y ubicación en el mapa, aviso antes de que venza el tiempo y pagos sin guardar el número completo ni el CVV. *(Proyecto en equipo)* | Kotlin · Firebase · Google Maps |
-| 🤖 **[Poké-IA Center](https://github.com/McEsteban/pokeia-asistente-estrategia-rag)** | Asistente de estrategia que responde **a partir de los documentos que se le suben** (RAG con búsqueda en archivos). | NestJS · React · OpenAI |
-| 📋 **[Tablero de PQRS](https://github.com/McEsteban/tablero-gestion-pqrs)** | Tablero de peticiones, quejas y reclamos: estados, tiempos de respuesta, línea de tiempo de cada caso y calidad de producto. | Python · Streamlit · pandas · Plotly |
-| 🔧 **[Tablero de Mantenimiento](https://github.com/McEsteban/tablero-mantenimiento-equipos)** | Indicadores de mantenimiento industrial: órdenes, paradas, costos y frecuencia de fallos por equipo. | Python · Streamlit · pandas · Plotly |
+| 🥛 **[Dairy Traceability](https://github.com/McEsteban/trazabilidad-lactea)** | System for dairy plants: raw material receiving, laboratory, production and inventory by lot, with a **PIN signature** for whoever records each entry, PDF reports and a Power BI connection. Tested with a simulated work shift and 136 SQL injection attempts. | React · Vite · Tailwind · FastAPI · PostgreSQL |
+| 📸 **[FotoLab](https://github.com/McEsteban/fotolab-analizador-fotografico)** · [demo](https://mcesteban.github.io/fotolab-analizador-fotografico/) | Analyzes the technical quality of a photo (sharpness, exposure, contrast, palette) and reveals its hidden metadata, such as the **GPS location**; lets you download a clean copy. The demo runs the Python engine **inside the browser**. | React · Vite · Tailwind · FastAPI · NumPy · Pyodide |
+| 🅿️ **[CrPark](https://github.com/McEsteban/crpark-estacionamiento-municipal)** | Android app to pay for municipal street parking in Costa Rica: vehicles, sessions with a live countdown and map location, an alert before time runs out, and payments without storing the full card number or the CVV. *(Team project)* | Kotlin · Firebase · Google Maps |
+| 🤖 **[Poké-IA Center](https://github.com/McEsteban/pokeia-asistente-estrategia-rag)** | Configurable AI assistant that answers **from the documents you upload** (RAG with file search). The demo uses competitive Pokémon strategy guides. | NestJS · React · OpenAI |
+| 📋 **[Customer Complaints Dashboard](https://github.com/McEsteban/tablero-gestion-pqrs)** | Dashboard for customer requests, complaints and claims: statuses, response times, a timeline for each case and product quality. | Python · Streamlit · pandas · Plotly |
+| 🔧 **[Maintenance Dashboard](https://github.com/McEsteban/tablero-mantenimiento-equipos)** | Industrial maintenance indicators: work orders, downtime, costs and failure frequency by equipment. | Python · Streamlit · pandas · Plotly |
 
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=McEsteban&show_icons=true&hide_border=true&count_private=true" height="160" alt="Estadísticas de GitHub">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=McEsteban&layout=compact&hide_border=true" height="160" alt="Lenguajes más usados">
+  <img src="https://github-readme-stats.vercel.app/api?username=McEsteban&show_icons=true&hide_border=true&count_private=true" height="160" alt="GitHub stats">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=McEsteban&layout=compact&hide_border=true" height="160" alt="Top languages">
 </p>
