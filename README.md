@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Esteban Mayorga Castro 👋</h1>
 <p align="center">
-  Information Systems Engineering graduate · Full-stack developer · El Salvador 🇸🇻<br>
+  Information Systems Engineering candidate · Full-stack developer · El Salvador 🇸🇻<br>
   I like building software that solves real operational problems: traceability, quality, maintenance and data.
 </p>
 
@@ -17,8 +17,6 @@
   <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white" alt="Tailwind CSS">
   <img src="https://img.shields.io/badge/TypeScript-3178C6?logo=typescript&logoColor=white" alt="TypeScript">
   <img src="https://img.shields.io/badge/NestJS-E0234E?logo=nestjs&logoColor=white" alt="NestJS">
-  <img src="https://img.shields.io/badge/Kotlin-7F52FF?logo=kotlin&logoColor=white" alt="Kotlin">
-  <img src="https://img.shields.io/badge/Firebase-DD2C00?logo=firebase&logoColor=white" alt="Firebase">
   <img src="https://img.shields.io/badge/Streamlit-FF4B4B?logo=streamlit&logoColor=white" alt="Streamlit">
   <img src="https://img.shields.io/badge/pandas-150458?logo=pandas&logoColor=white" alt="pandas">
   <img src="https://img.shields.io/badge/Power_BI-F2C811?logo=powerbi&logoColor=black" alt="Power BI">
